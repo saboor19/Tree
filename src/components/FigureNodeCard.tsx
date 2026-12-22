@@ -1,4 +1,5 @@
 import { ChevronDown, ChevronUp } from 'lucide-react';
+import { RANK_META } from '../types/lineage';
 import type { LayoutNode } from '../utils/treeLayout';
 
 interface FigureNodeCardProps {
@@ -25,13 +26,15 @@ export function FigureNodeCard({
   const hasQuran = node.evidence.quran.length > 0;
   const hasHadith = node.evidence.hadith.length > 0;
   const hasHistorical = node.evidence.historical.length > 0;
+  const hasComparative = (node.evidence.comparative?.length ?? 0) > 0;
+  const rankMeta = RANK_META[node.rank];
 
   return (
     <div
       id={`node-${node.id}`}
       role="button"
       tabIndex={0}
-      aria-label={`${node.name} (${node.honorific}), Level ${node.level}`}
+      aria-label={`${node.name} (${node.honorific}), ${rankMeta.label}, Level ${node.level}`}
       aria-selected={isSelected}
       className={[
         'figure-node',
@@ -85,6 +88,7 @@ export function FigureNodeCard({
             hasQuran ? 'Qur’an' : '',
             hasHadith ? 'Hadith' : '',
             hasHistorical ? 'Historical' : '',
+            hasComparative ? 'Jewish / Christian refs' : '',
           ]
             .filter(Boolean)
             .join(' · ')}
@@ -92,8 +96,11 @@ export function FigureNodeCard({
           <span className={`ev-dot quran ${hasQuran ? 'present' : ''}`} />
           <span className={`ev-dot hadith ${hasHadith ? 'present' : ''}`} />
           <span className={`ev-dot historical ${hasHistorical ? 'present' : ''}`} />
+          {hasComparative && <span className="ev-dot comparative present" />}
         </div>
-        <span className="node-level-tag">LVL {node.level}</span>
+        <span className={`node-rank-pill tone-${rankMeta.tone}`}>
+          {rankMeta.short}
+        </span>
       </div>
 
       {hasChildren && (

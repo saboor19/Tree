@@ -1370,3 +1370,335 @@ input {
     display: none;
   }
 }
+
+/* Prophetic Rank / Classification Styles */
+.node-rank-pill {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 2px 6px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.node-rank-pill.tone-gold {
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+  border-color: var(--border-gold);
+}
+.node-rank-pill.tone-emerald {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+.node-rank-pill.tone-slate {
+  background: var(--accent-slate-soft);
+  color: var(--accent-slate);
+}
+.node-rank-pill.tone-sand {
+  background: var(--accent-sand-soft);
+  color: var(--accent-sand);
+}
+
+.ev-dot.comparative {
+  background: var(--accent-slate);
+}
+
+.rank-banner {
+  margin-top: 12px;
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.rank-banner.tone-gold {
+  background: var(--accent-gold-soft);
+  border-color: var(--border-gold);
+}
+.rank-banner.tone-emerald {
+  background: var(--accent-emerald-soft);
+}
+.rank-banner.tone-slate {
+  background: var(--accent-slate-soft);
+}
+.rank-banner.tone-sand {
+  background: var(--accent-sand-soft);
+}
+
+.rank-banner-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.rank-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.rank-arabic {
+  font-family: var(--font-arabic);
+  font-size: 14px;
+  color: var(--accent-gold);
+}
+
+.rank-note {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+/* Crisp 3x2 drawer tabs grid so all 6 sections are always visible without clipping */
+.drawer-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 8px 18px;
+  gap: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-drawer);
+}
+.drawer-tab {
+  white-space: nowrap;
+  justify-content: center;
+  padding: 7px 6px;
+  font-size: 11.5px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+.drawer-tab.active {
+  background: var(--accent-gold-soft);
+  border-color: var(--border-gold);
+  color: var(--accent-gold);
+}
+.drawer-tab.active::after {
+  display: none;
+}
+
+/* Comparative Jewish / Christian Cards */
+.comparative-disclaimer {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--accent-slate-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+.comparative-disclaimer p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.tradition-badge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tradition-badge.jewish {
+  background: var(--accent-slate-soft);
+  color: var(--accent-slate);
+}
+
+.tradition-badge.christian {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.comparative-source-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.comparative-name-row {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.comparative-name-label {
+  color: var(--text-muted);
+}
+
+.alignment-note {
+  margin-top: 2px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-elevated);
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+/* Relations Tab Cards */
+.relation-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.relation-card {
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.relation-card.clickable {
+  cursor: pointer;
+}
+
+.relation-card.clickable:hover {
+  border-color: var(--border-gold);
+  background: var(--bg-surface-hover);
+}
+
+.relation-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.relation-name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.relation-arabic {
+  font-family: var(--font-arabic);
+  font-size: 16px;
+  color: var(--accent-gold);
+}
+
+.relation-role-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.relation-role {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--accent-emerald);
+}
+
+.relation-jump-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-gold);
+}
+
+.relation-note {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+/* Time & Region Tab */
+.time-hero-card {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-gold);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.time-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+}
+
+.time-hero-value {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.time-hero-sub {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.timeline-strip {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  gap: 4px;
+}
+
+.timeline-pip {
+  height: 6px;
+  border-radius: 4px;
+  background: var(--border-strong);
+}
+
+.timeline-pip.past {
+  background: var(--accent-emerald);
+  opacity: 0.55;
+}
+
+.timeline-pip.active {
+  background: var(--accent-gold);
+  box-shadow: 0 0 0 2px var(--accent-gold-soft);
+}
+
+.timeline-strip-labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.region-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.region-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
